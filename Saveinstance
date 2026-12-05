@@ -4237,8 +4237,6 @@ local Env = require("env")
 
 local UI = {}
 
-local LINKS = { "sirmemehub.com", "Gyuri", "scriptdumper.com", "exploitstrap.com" }
-
 -- 666 base custom theme. Every key can be overridden per call with options.GuiCustom = { ... }.
 local DEFAULTS = {
 	accent = Color3.fromRGB(255, 90, 66),    -- custom accent (666)
@@ -4250,7 +4248,7 @@ local DEFAULTS = {
 	trackColor = Color3.fromRGB(52, 44, 50),
 	failureColor = Color3.fromRGB(230, 95, 95),
 	title = nil,                             -- string, or function(version); nil = "SaveInstance 666 base " .. version
-	links = LINKS,                           -- {} hides the link line, or supply your own list
+	links = {},                              -- no links; set your own list to show one
 	linkColor = Color3.fromRGB(150, 155, 165),
 	cornerRadius = 12,                       -- panel corner radius
 	trackRadius = 1,                         -- progress bar corner radius
