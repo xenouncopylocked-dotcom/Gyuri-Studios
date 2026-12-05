@@ -4232,7 +4232,7 @@ local Env = require("env")
 
 local UI = {}
 
-local LINKS = { "sirmemehub.com", "Gyuri", "scriptdumper.com", "exploitstrap.com" }
+local LINKS = { "Gyuri", "scriptdumper.com", "exploitstrap.com" }
 
 -- 666 base custom theme. Every key can be overridden per call with options.GuiCustom = { ... }.
 local DEFAULTS = {
