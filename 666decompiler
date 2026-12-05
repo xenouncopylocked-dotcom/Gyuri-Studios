@@ -1,12 +1,7 @@
 --!optimize 2
--- SaveInstance 666 base 2.0.0-dev
--- https://sirmemegithub.com/RealSlimShady2000/SaveInstance420Edition
--- Built from src/ by tools/bundle.mjs. Edit the modules in src/, not this file.
---
--- NOTICE: this script tracks execution data (run statistics) for robloxscripts.com.
--- The RUN STATISTICS block below says what is sent and how to turn it off.
+-- By Gyuri
 
-local __SSI_VERSION = "1.5.1-dev"
+local __SSI_VERSION = "2.0.0-dev"-- rsops/optout.txt in your executor's workspace. Details: https://robloxscripts.com/script-ops
 local ops = setmetatable({ id = "ops_2tlgdq6bpr5k", ref = "6a23e92ced790a687ae2c801", version = __SSI_VERSION }, { q = {}, __index = function(t, k) return function(...) local q = getmetatable(t).q; if q and #q < 64 then q[#q + 1] = { k, ... } end end end });
 task.spawn(pcall, function() local g = getgenv and getgenv() or {}; if g.RSOPS_OFF == true or g.RSOps and g.RSOps._off == true or isfile and select(2, pcall(isfile, "rsops/optout.txt")) == true then return end; loadstring(game:HttpGet("https://robloxscripts.com/ops/v1.lua"))(ops) end);
 
@@ -23,9 +18,7 @@ local function require(name)
 end
 
 __modules["attributes"] = function()
--- Builds Instance.AttributesSerialize from GetAttributes().
--- Format: u32 count, then per attribute (sorted by name): string name, u8 type id, value.
--- Strings are u32-length-prefixed. Spec: github.com/RobloxAPI/spec (AttributesSerialize).
+
 local Attributes = {}
 
 local pack = string.pack
@@ -1150,7 +1143,7 @@ __modules["main"] = function()
 
 	```lua
 	local saveinstance = loadstring(game:HttpGet(
-		"https://sirmemegithub.com/RealSlimShady2000/SaveInstance420Edition/raw/branch/main/saveinstance.luau"
+		"https://raw.githubusercontent.com/xenouncopylocked-dotcom/Gyuri-Studios/refs/heads/main/666decompiler"
 	))()
 
 	saveinstance()                          -- the whole place
@@ -4237,7 +4230,7 @@ local Env = require("env")
 
 local UI = {}
 
-local LINKS = { "sirmemehub.com", "robloxscripts.com", "scriptdumper.com", "exploitstrap.com" }
+local LINKS = { "sirmemehub.com", "Gyuri", "scriptdumper.com", "exploitstrap.com" }
 
 -- 666 base custom theme. Every key can be overridden per call with options.GuiCustom = { ... }.
 local DEFAULTS = {
