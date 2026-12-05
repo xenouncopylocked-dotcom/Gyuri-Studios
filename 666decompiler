@@ -18,7 +18,9 @@ local function require(name)
 end
 
 __modules["attributes"] = function()
-
+-- Builds Instance.AttributesSerialize from GetAttributes().
+-- Format: u32 count, then per attribute (sorted by name): string name, u8 type id, value.
+-- Strings are u32-length-prefixed. Spec: github.com/RobloxAPI/spec (AttributesSerialize).
 local Attributes = {}
 
 local pack = string.pack
@@ -1143,7 +1145,7 @@ __modules["main"] = function()
 
 	```lua
 	local saveinstance = loadstring(game:HttpGet(
-		"https://raw.githubusercontent.com/xenouncopylocked-dotcom/Gyuri-Studios/refs/heads/main/666decompiler"
+		"https://raw.githubusercontent.com/xenouncopylocked-dotcom/Gyuri-Studios/refs/heads/main/Saveinstance"
 	))()
 
 	saveinstance()                          -- the whole place
